@@ -1,0 +1,14 @@
+<div class="avatar-card">
+  <div class="avatar-image-wrapper">
+    <img 
+      [src]="'img/' + avatar.img" 
+      [alt]="'Avatar di ' + avatar.name"
+      loading="lazy">
+  </div>
+  <div class="avatar-info">
+    <h3 class="avatar-name">{{ avatar.name }}</h3>
+    @if (avatar.note) {
+      <span class="avatar-note">{{ avatar.note }}</span>
+    }
+  </div>
+</div>

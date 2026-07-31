@@ -1,0 +1,15 @@
+<h1>{{ title() }}</h1>
+
+<table>
+  @for (rowIndex of rowsArray; track rowIndex) {
+    <tr>
+      @for (colIndex of colsArray; track colIndex) {
+        <td>
+          <app-cell 
+            [cellPosition]="cellPositions()[getFlatIndex(rowIndex, colIndex)]">
+          </app-cell>
+        </td>
+      }
+    </tr>
+  }
+</table>
